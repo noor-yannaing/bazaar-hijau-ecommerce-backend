@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: bazaar-hijau-api
+    env: java
+    buildCommand: "./mvnw clean package -DskipTests"
+    startCommand: "java -jar target/*.jar"
